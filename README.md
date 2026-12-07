@@ -91,7 +91,7 @@ Power BI Desktop, Power Query, DAX
 
 ## Files
 ```
-HR-Attrition-Dashboard/
+hr-attrition-dashboard/
 ├── HR_Attrition_Dashboard.pbix     # Power BI report
 ├── HR_Attrition_Dashboard.pdf      # PDF export
 ├── dataset/HR_Analytics.csv        # Course copy of the IBM Kaggle dataset (see Data source)
